@@ -1,0 +1,73 @@
+---
+import WhatsAppLink from '../ui/WhatsAppLink.astro';
+---
+
+<section id="invitacion-lima" class="section-space bg-soft-mint" aria-labelledby="invitation-title">
+  <div class="page-width">
+    <div class="flex flex-wrap items-center justify-between gap-4 border-b border-dark/20 pb-5">
+      <p class="eyebrow flex items-center gap-3">
+        <span class="status-dot"></span> UNA INVITACIÓN PARA TI
+      </p>
+      <span class="tiny-label text-muted">LIMA, PERÚ</span>
+    </div>
+
+    <div class="mt-10 grid items-center gap-12 lg:mt-14 lg:grid-cols-[minmax(0,1fr)_minmax(280px,420px)] lg:gap-20">
+      <div data-reveal>
+        <p class="eyebrow text-deep-green">FORMACIÓN REVEAL YOUR POWER</p>
+        <h2 id="invitation-title" class="display-title mt-5">
+          Conocerte es el comienzo de <em>todo lo que puedes transformar.</em>
+        </h2>
+        <p class="mt-7 max-w-xl text-body text-muted">
+          Te invitamos a vivir una experiencia de formación en Lima para explorar tus fortalezas,
+          descubrir nuevas perspectivas y llevar lo aprendido a tu crecimiento personal y a tu
+          manera de acompañar a otros.
+        </p>
+
+        <div class="mt-9 grid gap-6 border-y border-dark/20 py-7 sm:grid-cols-3 sm:gap-5">
+          <div>
+            <span class="tiny-label text-deep-green">01 / EXPLORA</span>
+            <p class="mt-2 font-editorial text-2xl leading-tight">Conecta contigo</p>
+            <p class="mt-2 text-base leading-relaxed text-muted">Reconoce tus fortalezas y abre espacio al autoconocimiento.</p>
+          </div>
+          <div>
+            <span class="tiny-label text-deep-green">02 / APRENDE</span>
+            <p class="mt-2 font-editorial text-2xl leading-tight">Aprende haciendo</p>
+            <p class="mt-2 text-base leading-relaxed text-muted">Descubre la metodología a través de una experiencia práctica.</p>
+          </div>
+          <div>
+            <span class="tiny-label text-deep-green">03 / COMPARTE</span>
+            <p class="mt-2 font-editorial text-2xl leading-tight">Crece y acompaña</p>
+            <p class="mt-2 text-base leading-relaxed text-muted">Encuentra nuevas formas de acompañar el crecimiento de otros.</p>
+          </div>
+        </div>
+
+        <div class="mt-8">
+          <WhatsAppLink label="Consultar formación en Lima" interest="lima" variant="dark" />
+          <p class="mt-4 max-w-lg text-sm leading-relaxed text-muted">
+            Consulta fechas, disponibilidad y promociones vigentes. El video menciona una promoción de Black Friday.
+          </p>
+        </div>
+      </div>
+
+      <figure class="mx-auto w-full max-w-[420px] lg:mx-0" data-reveal>
+        <div class="overflow-hidden rounded-lg bg-dark shadow-[0_22px_55px_#101c1b26]">
+          <video
+            class="block aspect-[9/16] w-full object-contain"
+            controls
+            playsinline
+            preload="none"
+            poster={`${import.meta.env.BASE_URL}videos/formacion-poster.jpg`}
+            aria-label="Invitación a la formación Reveal Your Power en Lima, Perú"
+          >
+            <source src={`${import.meta.env.BASE_URL}videos/formacion-reveal-your-power.mp4`} type="video/mp4" />
+            Tu navegador no admite la reproducción de video.
+          </video>
+        </div>
+        <figcaption class="mt-4 flex items-center justify-between gap-4 text-sm text-muted">
+          <span>CONOCE LA INVITACIÓN</span>
+          <span>REVEAL YOUR POWER</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>

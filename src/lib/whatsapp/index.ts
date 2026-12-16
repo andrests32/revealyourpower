@@ -6,6 +6,7 @@ export const messages = {
   practitioner:
     'Hola, me gustaría recibir información sobre el módulo Practitioner de Reveal Your Power.',
   training: 'Hola, quisiera recibir información sobre la ruta de formación de Reveal Your Power.',
+  lima: 'Hola, vi la invitación a la formación Reveal Your Power en Lima y quisiera conocer las fechas, disponibilidad y promociones vigentes.',
 } as const;
 
 export type ContactInterest = keyof typeof messages;
